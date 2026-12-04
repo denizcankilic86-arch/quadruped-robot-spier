@@ -8,4 +8,4 @@ This CAD assembly was designed in Autodesk Fusion with accurate dimensions and p
 * `esad tankı.step` - Tank/auxiliary module
 
 ### Preview
-![Quadruped Robot Preview](preview.jpeg)
+![Quadruped Robot Preview](preview.jpeg.jpeg)
