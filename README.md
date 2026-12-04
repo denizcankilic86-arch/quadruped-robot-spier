@@ -1,16 +1,31 @@
-# quadruped-robot-spier
-This CAD assembly was designed in Autodesk Fusion with accurate dimensions and proper fit tolerances for smooth mechanical assembly. The model is fully compatible with standard MG90 and MG90S micro servos, making it ready for direct integration and prototyping.
+# Quadruped Robot (Spier)
 
-### Preview
-![Quadruped Robot Preview 1](preview.jpeg.jpeg)
-![Quadruped Robot Preview 2](preview_2.jpeg.jpeg)
-![Quadruped Robot Preview 3](preview_3.jpeg.jpeg)
+A quadruped robot assembly designed in Autodesk Fusion with accurate dimensions and proper fit tolerances for smooth mechanical assembly. The model is compatible with standard **MG90** and **MG90S** micro servos and is ready for direct integration and prototyping.
 
-### Native Assembly
-- `quadruped_assembly.f3d` - Native Autodesk Fusion assembly file
+<table>
+  <tr>
+    <td><img src="preview.jpeg.jpeg" alt="Preview 1"></td>
+    <td><img src="preview_2.jpeg.jpeg" alt="Preview 2"></td>
+    <td><img src="preview_3.jpeg.jpeg" alt="Preview 3"></td>
+  </tr>
+</table>
 
-### Included Parts (STEP)
-- `main body.step` & `upper body.step` & `lower body.step` - Chassis and body frame
-- `hip left.step` & `hip right.step` - Hip joints
-- `femur.step`, `shank left.step`, `coupler.step`, `tip.step` - Leg linkage mechanism
+## Native Assembly
 
+| File | Description |
+|------|-------------|
+| [`quadruped_assembly.f3d`](quadruped_assembly.f3d) | Complete Autodesk Fusion assembly |
+
+## Parts (STEP)
+
+| Group | Files |
+|-------|-------|
+| Chassis and body frame | `main body.step`, `upper body.step`, `lower body.step` |
+| Hip joints | `hip left.step`, `hip right.step` |
+| Leg linkage | `femur.step`, `shank left.step`, `shank right.step`, `coupler.step`, `tip.step` |
+| Other | `esad tankı.step` |
+
+## Notes
+
+- Designed around MG90 / MG90S servo dimensions.
+- Print a test fit of the servo mounts before printing the full set, as tolerances vary between printers and materials.
