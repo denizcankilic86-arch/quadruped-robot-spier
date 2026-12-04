@@ -1,4 +1,4 @@
-# Quadruped Robot (Spier)
+# Quadruped Robot (Spider)
 
 A quadruped robot assembly designed in Autodesk Fusion with accurate dimensions and proper fit tolerances for smooth mechanical assembly. The model is compatible with standard **MG90** and **MG90S** micro servos and is ready for direct integration and prototyping.
 
