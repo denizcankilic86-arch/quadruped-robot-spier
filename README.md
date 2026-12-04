@@ -12,5 +12,5 @@ This CAD assembly was designed in Autodesk Fusion with accurate dimensions and p
 ### Included Parts (STEP)
 - `main body.step` & `upper body.step` & `lower body.step` - Chassis and body frame
 - `hip left.step` & `hip right.step` - Hip joints
-- `femur.step`, `shank left.step`, `shank right.step`, `coupler.step`, `tip.step` - Leg linkage mechanism
-- `esad tankı.step` - Tank/auxiliary module
+- `femur.step`, `shank left.step`, `coupler.step`, `tip.step` - Leg linkage mechanism
+
