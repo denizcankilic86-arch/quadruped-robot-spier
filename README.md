@@ -3,8 +3,8 @@ This CAD assembly was designed in Autodesk Fusion with accurate dimensions and p
 
 ### Preview
 ![Quadruped Robot Preview 1](preview.jpeg.jpeg)
-![Quadruped Robot Preview 2](preview2.jpeg.jpeg)
-![Quadruped Robot Preview 3](preview3.jpeg.jpeg)
+![Quadruped Robot Preview 2](preview_2.jpeg.jpeg)
+![Quadruped Robot Preview 3](preview_3.jpeg.jpeg)
 
 ### Native Assembly
 - `quadruped_assembly.f3d` - Native Autodesk Fusion assembly file
